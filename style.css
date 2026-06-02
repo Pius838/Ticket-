@@ -1,0 +1,128 @@
+p{
+  font-family: Inconsolata;
+  text-align: center;
+  color: white;
+  margin-bottom: 0;
+}
+
+.container{
+  background-image: url("background.png");
+  width: 825px;
+  height: 630px;
+  justify-self: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.background{
+  width: 825px;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  z-index: -1;
+
+}
+
+.pattern-top{
+  width: 300px;
+  position: fixed;
+  margin-left: 525px;
+  margin-top: 45px;
+}
+
+.logo-1{
+  width: 100px;
+}
+
+.intro{
+  font-size: 40px;
+  width: 550px;
+  justify-self: center;
+}
+
+.name{
+  color:  hsl(7, 88%, 67%);
+}
+
+.confirmation{
+  font-size: 13px;
+  width: 280px;
+  justify-self: center;
+}
+
+.email{
+  color: hsl(7, 71%, 60%);
+}
+
+.ticket-container{
+  margin-top: 50px;
+}
+
+.ticket{
+  width: 400px;
+  position: absolute;
+  margin-left: 200px;
+  z-index: -1;
+  
+}
+
+.ticket-logo{
+  width: auto;
+  margin-right: 180px;
+  padding-top: 10px;
+}
+
+.date{
+  color: gray;
+  margin-top: -3px;
+  margin-right: 100px;
+}
+
+.profile{
+  margin-top: 30px;
+}
+
+.profile-pic{
+  position: absolute;
+  width: 50px;
+  border-radius: 5px;
+  z-index: -1;
+  margin-left: 210px;
+  margin-top: 60px;
+}
+
+.name2{
+  margin-right: 160px;
+  margin-left: px;
+  margin-top: 20px;
+}
+
+.icon{
+  width: 15px;
+  margin-left: 5px;
+  margin-left: -5px;
+  padding-left: 5px;
+  padding-top: 5px;
+}
+
+.profile-name{
+  text-align: left;
+  margin-bottom: -20px;
+  padding-right: 120px;
+  padding-top: 30px;
+}
+
+.serial-num{
+  color: gray;
+  writing-mode: vertical-rl;
+  margin-left: 90px;
+  margin-top: -15px;
+  padding-left: 200px;
+  position: static;
+}
+
+.pattern-bottom{
+  width: 430px;
+  position: static;
+  z-index: -2;
+}
